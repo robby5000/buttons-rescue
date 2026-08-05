@@ -1,3 +1,5 @@
-# buttons-rescue
+# Buttons Rescue
 
-Diagnostic initialization commit pushed with a fine-grained PAT that has Contents read/write and Metadata read-only, but no Issues permission.
+Course starter repository for the Marmalade Nook repair project.
+
+The files intentionally contain eight problems tracked on the issue board. Students repair them one at a time, verify each change locally and live, and close each issue with a focused commit.
